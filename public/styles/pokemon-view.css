@@ -1,0 +1,132 @@
+#container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+#buttons_information{
+  display: flex;
+  flex-direction: row;
+  justify-content: left;
+  padding: 5px;
+}
+
+#buttons_information button{
+  margin-right: 10px;
+  padding: 2px 10px;
+}
+
+#buttons_information p{
+  display: flex;
+  justify-content: flex-end;
+}
+
+#pokemon-view-container{
+  border: 1px solid rgb(150, 150, 150);
+  display: flex;
+  width: 80%;
+}
+
+#pokemon-title{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(194, 194, 194);
+  width: 250px;
+}
+
+#pokemon-informations{
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 250px);
+}
+
+#pokemon-description{
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+#pokemon-types{
+  padding: 10px;
+}
+
+#pokemon-types div{
+  display: flex;
+  margin-bottom: 20px;
+}
+
+#pokemon-types p{
+  margin: 5px;
+}
+
+#pokemon-stats{
+  padding: 10px;
+}
+
+#pokemon-stats #stats{
+  display: flex;
+}
+
+#pokemon-stats #stats ul{
+  width: 150px;
+  font-size: 19px;
+}
+
+#pokemon-stats #stats ul li:first-child{
+  font-weight: bold;
+}
+
+#pokemon-stats #stats li{
+  list-style-type: none;
+}
+
+h2{
+  color: rgb(143, 1, 1);
+  margin-bottom: 5px;
+}
+
+/* 
+
+  LISTE DES TYPES
+
+*/
+
+.type{
+  padding: 5px 15px;
+  border-radius: 5px;
+  color: white;
+}
+
+#Poison{
+  background-color: blueviolet;
+}
+
+#Plante{
+  background-color: rgb(43, 226, 58);
+}
+
+#Feu{
+  background-color: rgb(226, 43, 43);
+}
+
+#Insecte{
+  background-color: rgb(43, 226, 98);
+}
+
+#Normal{
+  background-color: rgb(43, 144, 226);
+}
+
+#Vol{
+  background-color: rgb(226, 153, 43);
+}
+
+#Electrik{
+  background-color: rgb(212, 209, 0);
+}
+
+#Fée{
+  background-color: rgb(255, 0, 234);
+}

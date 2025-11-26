@@ -1,0 +1,38 @@
+src/
+├── ui/               
+│   ├── components/   
+│   └── pages/        
+├── core/             
+│   ├── controller/         
+│   └── entities/       
+│   └── repository/       
+│   └── requests/       
+│   └── router/       
+├── share/   
+
+Vue (CreatePokemonView)
+        ↓ appelle
+Controller (CreatePokemonController)
+        ↓ injecte
+Use-case (CreatePokemon)
+        ↓ utilise
+Repository (PokemonRequests)
+
+
+
+
+import { PokemonRequests } from './core/requests/PokemonRequests';
+import { Pokemon } from './core/entities/Pokemon';
+
+const pokemonRequests = new PokemonRequests()
+const pokemon = new Pokemon({
+  name: 'Bob',
+  hp: 5,
+  cp:2,
+  picture: "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/023.png",
+  types: ["Poison"]
+})
+console.log(pokemon.toObject())
+await pokemonRequests.add(pokemon.toObject())
+const all = await pokemonRequests.getAll()
+console.log(all)

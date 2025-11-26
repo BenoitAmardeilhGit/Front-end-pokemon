@@ -1,0 +1,31 @@
+header{
+  border-bottom: 1px solid rgb(233, 233, 233);
+  background-color: var(--header-bg);
+  height: 50px;
+}
+
+header nav{
+  display: flex;
+  align-items: center;
+  height: inherit;
+}
+
+header ul{
+  display: flex;
+}
+
+header li{
+  list-style-type: none;
+}
+
+header a{
+  display: block;
+  text-decoration: none;
+  color: black;
+  padding: 10px;
+}
+
+header a:hover{
+  cursor: pointer;
+  background-color: rgb(231, 231, 231);
+}
